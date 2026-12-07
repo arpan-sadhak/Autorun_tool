@@ -37,7 +37,7 @@ pip --version
 Install directly from GitHub:
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/autorun_tool.git
+pip install git+https://github.com/arpan-sadhak/autorun_tool.git
 ```
 
 ---
